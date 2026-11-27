@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">GrayScroll</string>
+    <string name="title_activity_main">GrayScroll</string>
+    <string name="package_name">com.grayscroll.app</string>
+    <string name="custom_url_scheme">com.grayscroll.app</string>
+    <string name="accessibility_service_label">GrayScroll Reel Counter</string>
+    <string name="accessibility_service_description">Counts reel and short-video swipes on-device in Instagram, YouTube, Facebook, and Snapchat so GrayScroll can warn you at 80% and turn your screen grayscale at your daily limit. No screen content ever leaves your phone.</string>
+</resources>

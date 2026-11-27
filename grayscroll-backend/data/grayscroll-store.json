@@ -1,0 +1,282 @@
+{
+  "users": {
+    "user_maya_demo": {
+      "id": "user_maya_demo",
+      "email": "maya.focus@example.com",
+      "name": "Maya Chen",
+      "avatarColor": "#34D399",
+      "inviteCode": "MAYA2026",
+      "friends": [],
+      "limits": {
+        "globalDailyLimit": 25,
+        "perAppEnabled": false,
+        "instagramLimit": 12,
+        "youtubeLimit": 12,
+        "facebookLimit": 8,
+        "snapchatLimit": 8,
+        "trustedPinHolder": ""
+      },
+      "focusSchedules": [],
+      "dailyStats": {
+        "2026-11-27": {
+          "date": "2026-11-27",
+          "totalReels": 9,
+          "appTotals": {
+            "instagram": 5,
+            "youtube": 4,
+            "facebook": 0,
+            "snapchat": 0
+          },
+          "dailyLimit": 25,
+          "grayscaleTriggered": false
+        }
+      }
+    },
+    "user_liam_demo": {
+      "id": "user_liam_demo",
+      "email": "liam.zen@example.com",
+      "name": "Liam Patel",
+      "avatarColor": "#F59E0B",
+      "inviteCode": "LIAM2026",
+      "friends": [],
+      "limits": {
+        "globalDailyLimit": 30,
+        "perAppEnabled": false,
+        "instagramLimit": 15,
+        "youtubeLimit": 15,
+        "facebookLimit": 10,
+        "snapchatLimit": 10,
+        "trustedPinHolder": ""
+      },
+      "focusSchedules": [],
+      "dailyStats": {
+        "2026-11-27": {
+          "date": "2026-11-27",
+          "totalReels": 19,
+          "appTotals": {
+            "instagram": 11,
+            "youtube": 6,
+            "facebook": 0,
+            "snapchat": 2
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        }
+      }
+    },
+    "user_652bab95a80a": {
+      "id": "user_652bab95a80a",
+      "email": "alex.focus@gmail.com",
+      "name": "Alex Rivera",
+      "avatarColor": "#818CF8",
+      "inviteCode": "6A1C47",
+      "friends": [
+        "user_maya_demo",
+        "user_liam_demo"
+      ],
+      "limits": {
+        "globalDailyLimit": 55,
+        "perAppEnabled": false,
+        "instagramLimit": 15,
+        "youtubeLimit": 15,
+        "facebookLimit": 10,
+        "snapchatLimit": 10,
+        "trustedPinHolder": ""
+      },
+      "focusSchedules": [
+        {
+          "name": "Study Focus",
+          "modeType": "STUDY",
+          "startHour": 9,
+          "startMinute": 0,
+          "endHour": 12,
+          "endMinute": 0,
+          "daysMask": 127,
+          "enabled": true
+        },
+        {
+          "name": "Sleep Wind-Down",
+          "modeType": "SLEEP",
+          "startHour": 22,
+          "startMinute": 30,
+          "endHour": 7,
+          "endMinute": 0,
+          "daysMask": 127,
+          "enabled": true
+        }
+      ],
+      "dailyStats": {
+        "2026-11-14": {
+          "date": "2026-11-14",
+          "totalReels": 14,
+          "appTotals": {
+            "instagram": 7,
+            "youtube": 4,
+            "facebook": 2,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-15": {
+          "date": "2026-11-15",
+          "totalReels": 22,
+          "appTotals": {
+            "instagram": 11,
+            "youtube": 7,
+            "facebook": 3,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-16": {
+          "date": "2026-11-16",
+          "totalReels": 18,
+          "appTotals": {
+            "instagram": 9,
+            "youtube": 6,
+            "facebook": 2,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-17": {
+          "date": "2026-11-17",
+          "totalReels": 34,
+          "appTotals": {
+            "instagram": 16,
+            "youtube": 11,
+            "facebook": 4,
+            "snapchat": 3
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": true
+        },
+        "2026-11-18": {
+          "date": "2026-11-18",
+          "totalReels": 21,
+          "appTotals": {
+            "instagram": 10,
+            "youtube": 7,
+            "facebook": 3,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-19": {
+          "date": "2026-11-19",
+          "totalReels": 16,
+          "appTotals": {
+            "instagram": 8,
+            "youtube": 5,
+            "facebook": 2,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-20": {
+          "date": "2026-11-20",
+          "totalReels": 12,
+          "appTotals": {
+            "instagram": 6,
+            "youtube": 4,
+            "facebook": 1,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-21": {
+          "date": "2026-11-21",
+          "totalReels": 26,
+          "appTotals": {
+            "instagram": 12,
+            "youtube": 8,
+            "facebook": 3,
+            "snapchat": 3
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-22": {
+          "date": "2026-11-22",
+          "totalReels": 19,
+          "appTotals": {
+            "instagram": 9,
+            "youtube": 6,
+            "facebook": 2,
+            "snapchat": 2
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-23": {
+          "date": "2026-11-23",
+          "totalReels": 28,
+          "appTotals": {
+            "instagram": 13,
+            "youtube": 9,
+            "facebook": 3,
+            "snapchat": 3
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-24": {
+          "date": "2026-11-24",
+          "totalReels": 15,
+          "appTotals": {
+            "instagram": 7,
+            "youtube": 5,
+            "facebook": 2,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-25": {
+          "date": "2026-11-25",
+          "totalReels": 11,
+          "appTotals": {
+            "instagram": 5,
+            "youtube": 4,
+            "facebook": 1,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-26": {
+          "date": "2026-11-26",
+          "totalReels": 24,
+          "appTotals": {
+            "instagram": 12,
+            "youtube": 8,
+            "facebook": 3,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        },
+        "2026-11-27": {
+          "date": "2026-11-27",
+          "totalReels": 14,
+          "appTotals": {
+            "instagram": 7,
+            "youtube": 4,
+            "facebook": 2,
+            "snapchat": 1
+          },
+          "dailyLimit": 30,
+          "grayscaleTriggered": false
+        }
+      },
+      "updatedAt": "2026-11-27T16:05:25.026Z"
+    }
+  },
+  "pairingCodes": {}
+}

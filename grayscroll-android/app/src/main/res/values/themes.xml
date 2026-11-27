@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.GrayScroll" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF090D16</item>
+        <item name="android:navigationBarColor">#FF090D16</item>
+        <item name="android:windowBackground">#FF090D16</item>
+    </style>
+</resources>
